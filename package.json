@@ -1,0 +1,22 @@
+{
+  "name": "elan-boutique-website",
+  "version": "1.0.0",
+  "description": "Premium luxury fashion boutique static website for ÉLAN Boutique, Hyderabad.",
+  "main": "index.html",
+  "scripts": {
+    "start": "browser-sync start --server --files \"*.html, css/*.css, js/*.js\"",
+    "dev": "browser-sync start --server --files \"*.html, css/*.css, js/*.js\""
+  },
+  "keywords": [
+    "luxury",
+    "fashion",
+    "boutique",
+    "portfolio",
+    "static-website"
+  ],
+  "author": "ÉLAN Boutique Development Team",
+  "license": "MIT",
+  "devDependencies": {
+    "browser-sync": "^3.0.3"
+  }
+}

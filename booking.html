@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book a private luxury fashion consultation at ÉLAN Boutique. Personal styling, custom bridal fittings, custom stitching, and festive shopping registry.">
+    <title>Book Styling Consultation | ÉLAN Boutique Atelier Appointment</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Animated Loading Screen -->
+    <div id="loader">
+        <div class="loader-logo">ÉLAN<span>.</span></div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="header-logo">ÉLAN<span>.</span></a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="booking.html" class="nav-link active">Book Styling</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-icons">
+                <a href="collections.html?search=true" class="nav-icon" id="search-nav-trigger" aria-label="Search Collection">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="collections.html?wishlist=true" class="nav-icon" id="wishlist-nav-trigger" aria-label="View Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="wishlist-count">0</span>
+                </a>
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-regular fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header (Editorial) -->
+    <section class="collections-header">
+        <div class="container">
+            <span class="section-subtitle">Private Registry</span>
+            <h1 class="section-title">Schedule a <span>Styling Session</span></h1>
+            <p style="font-size: 1.6rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto;">Experience 1-on-1 luxury couture design, custom bridal fittings, and premium tailoring at our Jubilee Hills studio.</p>
+        </div>
+    </section>
+
+    <!-- Booking Content Section -->
+    <section class="section booking-section" style="background-color: var(--bg-secondary); padding-top: 5rem;">
+        <div class="container">
+            <div class="booking-grid">
+                <!-- Left Column (Brand info / Perks) -->
+                <div class="booking-info-box reveal">
+                    <h3>What to expect during your <span>Private Consultation</span></h3>
+                    <p>At ÉLAN, we treat styling sessions as an immersive experience. Whether you're selecting your bridal trousseau or seeking a modern tailored wardrobe, we ensure a premium studio atmosphere.</p>
+                    
+                    <ul class="booking-perk-list" style="margin-top: 4rem;">
+                        <li>
+                            <i class="fa-solid fa-sparkles"></i>
+                            <div>
+                                <strong style="display:block; font-size:1.6rem; margin-bottom:0.5rem;">Dedicated Styling Consultant</strong>
+                                <span style="font-size:1.4rem; color:var(--text-secondary);">Enjoy complete, undisturbed guidance from our creative designers.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-mug-hot"></i>
+                            <div>
+                                <strong style="display:block; font-size:1.6rem; margin-bottom:0.5rem;">Complimentary Refreshments</strong>
+                                <span style="font-size:1.4rem; color:var(--text-secondary);">Indulge in artisanal coffees, fine teas, and fresh juices during your session.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-tape"></i>
+                            <div>
+                                <strong style="display:block; font-size:1.6rem; margin-bottom:0.5rem;">Precision Measurements & Drape</strong>
+                                <span style="font-size:1.4rem; color:var(--text-secondary);">Get professional sizing evaluations for custom stitched sarees, lehengas, and kurtas.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                            <div>
+                                <strong style="display:block; font-size:1.6rem; margin-bottom:0.5rem;">No Commitment, Bespoke Experience</strong>
+                                <span style="font-size:1.4rem; color:var(--text-secondary);">We prioritize design alignment and artistic comfort over high-pressure sales.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Right Column (Consultation Form) -->
+                <div class="booking-form-wrapper reveal">
+                    <form class="booking-form glass-card" id="elan-booking-form" novalidate>
+                        <!-- Personal Details -->
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="booking-name" class="form-label">Full Name</label>
+                                <input type="text" id="booking-name" class="form-control" placeholder="YOUR FULL NAME" required aria-label="Full Name">
+                            </div>
+                            <div class="form-group">
+                                <label for="booking-phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="booking-phone" class="form-control" placeholder="10-DIGIT MOBILE NUMBER" required aria-label="Phone Number">
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="booking-email" class="form-label">Email Address</label>
+                                <input type="email" id="booking-email" class="form-control" placeholder="EMAIL ADDRESS" required aria-label="Email Address">
+                            </div>
+                            <div class="form-group">
+                                <label for="booking-date" class="form-label">Preferred Date</label>
+                                <input type="date" id="booking-date" class="form-control" required aria-label="Appointment Date">
+                            </div>
+                        </div>
+
+                        <!-- Occasion selection (Radio Cards) -->
+                        <div class="form-group">
+                            <span class="form-label">Consultation Occasion</span>
+                            <div class="occasion-grid" id="occasion-picker">
+                                <label class="occasion-card active">
+                                    <input type="radio" name="occasion" value="Bridal Consultation" checked>
+                                    <i class="fa-solid fa-gem"></i>
+                                    <span>Bridal Fitting</span>
+                                </label>
+                                
+                                <label class="occasion-card">
+                                    <input type="radio" name="occasion" value="Custom Stitching">
+                                    <i class="fa-solid fa-scissors"></i>
+                                    <span>Tailoring</span>
+                                </label>
+                                
+                                <label class="occasion-card">
+                                    <input type="radio" name="occasion" value="Personal Styling">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                    <span>Styling</span>
+                                </label>
+                                
+                                <label class="occasion-card">
+                                    <input type="radio" name="occasion" value="Festive Shopping">
+                                    <i class="fa-solid fa-bag-shopping"></i>
+                                    <span>Shopping</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Notes/Message -->
+                        <div class="form-group">
+                            <label for="booking-message" class="form-label">Special Requests / Notes</label>
+                            <textarea id="booking-message" rows="4" class="form-control" placeholder="E.G. BRIDAL THEME, COLOR PREFERENCES, COUTURE DETAILS..." style="resize:none;" aria-label="Additional Message"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1.8rem 0;">Request Atelier Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elegant Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">ÉLAN<span>.</span></a>
+                    <p>Curated luxury fashion boutique celebrating traditional Indian handlooms and modern global silhouettes. Handcrafted elegance in every detail.</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://pinterest.com" target="_blank" class="social-icon" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                        <a href="https://whatsapp.com" target="_blank" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Collections</h4>
+                    <ul class="footer-links">
+                        <li><a href="collections.html?category=Sarees">Luxury Sarees</a></li>
+                        <li><a href="collections.html?category=Kurtis">Designer Kurtas</a></li>
+                        <li><a href="collections.html?category=Bridal">Bridal Couture</a></li>
+                        <li><a href="collections.html?category=Western%20Wear">Contemporary Wear</a></li>
+                        <li><a href="collections.html?category=Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Brand Story</a></li>
+                        <li><a href="gallery.html">Masonry Gallery</a></li>
+                        <li><a href="booking.html">Book styling session</a></li>
+                        <li><a href="contact.html">Store Location</a></li>
+                        <li><a href="pitch.html" style="color: var(--accent-gold); font-weight: 600;"><i class="fa-solid fa-chart-line" style="margin-right: 5px;"></i> Client Pitch Deck</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact-col">
+                    <h4 class="footer-heading">Atelier Store</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>102, Gold Crest Plaza, Jubilee Hills, Hyderabad - 500033</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 91234 56789 / 040-4567890</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>concierge@elanboutique.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Mon - Sat: 11:00 AM - 8:30 PM<br>Sunday: By Appointment Only</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ÉLAN Boutique. All Rights Reserved. Crafted for Portfolio Showcase.</p>
+                <p>Designed with <i class="fa-solid fa-heart" style="color: var(--accent-gold);"></i> for Modern Fashion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Actions (WhatsApp & Back To Top) -->
+    <div class="floating-actions">
+        <button class="btn-floating btn-whatsapp" id="whatsapp-btn" aria-label="Contact via WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </button>
+        <button class="btn-floating btn-back-to-top" id="back-to-top" aria-label="Back to Top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Success Modal Overlay -->
+    <div class="modal-overlay" id="booking-success-modal">
+        <div class="modal-container glass-card success-modal" id="booking-success-content">
+            <!-- Filled dynamically by js/booking.js -->
+        </div>
+    </div>
+
+    <!-- Common JS scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+</html>

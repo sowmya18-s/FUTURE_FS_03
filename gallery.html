@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore ÉLAN Boutique's digital fashion catalog. High-fashion photoshoots, brand lookbooks, and luxury styling displays in Hyderabad.">
+    <title>Gallery | ÉLAN Boutique Masonry Lookbook</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Animated Loading Screen -->
+    <div id="loader">
+        <div class="loader-logo">ÉLAN<span>.</span></div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="header-logo">ÉLAN<span>.</span></a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+                <a href="booking.html" class="nav-link">Book Styling</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-icons">
+                <a href="collections.html?search=true" class="nav-icon" id="search-nav-trigger" aria-label="Search Collection">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="collections.html?wishlist=true" class="nav-icon" id="wishlist-nav-trigger" aria-label="View Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="wishlist-count">0</span>
+                </a>
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-regular fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header (Editorial) -->
+    <section class="gallery-intro">
+        <div class="container">
+            <span class="section-subtitle">Visual Inspiration</span>
+            <h1 class="section-title">Atelier <span>Photoshoots</span></h1>
+            <p style="font-size: 1.6rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto;">A collection of editorial captures showcasing luxury textiles and custom silhouettes in raw styling environments.</p>
+        </div>
+    </section>
+
+    <!-- Masonry Section -->
+    <section class="section" style="background-color: var(--bg-secondary); padding-top: 2rem;">
+        <div class="container">
+            <div class="masonry-grid reveal">
+                <!-- Item 1 (Vertical) -->
+                <div class="masonry-item" onclick="location.href='collections.html?category=Bridal'">
+                    <img src="assets/images/bridal_collection.png" alt="Bridal Shoot Gold Lehenga">
+                    <div class="masonry-info">
+                        <span class="masonry-tag">Bridal Shoot</span>
+                        <h3 class="masonry-title">Royal Gilded Serenity</h3>
+                    </div>
+                </div>
+
+                <!-- Item 2 (Square/Landscape-ish) -->
+                <div class="masonry-item" onclick="location.href='collections.html?category=Accessories'">
+                    <img src="assets/images/accessories.png" alt="Accessories Jewelry flatlay">
+                    <div class="masonry-info">
+                        <span class="masonry-tag">Atelier Details</span>
+                        <h3 class="masonry-title">Gold and Pearl Accents</h3>
+                    </div>
+                </div>
+
+                <!-- Item 3 (Vertical) -->
+                <div class="masonry-item" onclick="location.href='collections.html?category=Sarees'">
+                    <img src="assets/images/ethnic_wear.png" alt="Saree photoshoot model">
+                    <div class="masonry-info">
+                        <span class="masonry-tag">Heritage Collection</span>
+                        <h3 class="masonry-title">Handwoven Emerald Heritage</h3>
+                    </div>
+                </div>
+
+                <!-- Item 4 (Vertical) -->
+                <div class="masonry-item" onclick="location.href='collections.html?category=Western%20Wear'">
+                    <img src="assets/images/contemporary_wear.png" alt="Western Wear suit photoshoot">
+                    <div class="masonry-info">
+                        <span class="masonry-tag">Contemporary Shoot</span>
+                        <h3 class="masonry-title">Tailored Ivory Contours</h3>
+                    </div>
+                </div>
+
+                <!-- Item 5 (Square/Landscape) -->
+                <div class="masonry-item" onclick="location.href='about.html'">
+                    <img src="assets/images/designer_spotlight.png" alt="Creative director portrait banner">
+                    <div class="masonry-info">
+                        <span class="masonry-tag">Designer Spotlight</span>
+                        <h3 class="masonry-title">Creative Space - Atelier</h3>
+                    </div>
+                </div>
+
+                <!-- Item 6 (Vertical) -->
+                <div class="masonry-item" onclick="location.href='collections.html?category=Party%20Wear'">
+                    <img src="assets/images/hero_banner.png" alt="Evening gown catalog banner">
+                    <div class="masonry-info">
+                        <span class="masonry-tag">Party Collection</span>
+                        <h3 class="masonry-title">Midnight Silk & Draping</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-box glass-card reveal">
+                <span class="section-subtitle">Élan Privé</span>
+                <h3 style="font-size: 3rem; margin-top: 1rem; font-weight: 300;">Subscribe to the <span>Atelier Letters</span></h3>
+                <p style="font-size: 1.5rem; color: var(--text-secondary); margin-top: 1.5rem;">Join our exclusive registry for seasonal lookbooks, private trunk show invitations, and boutique updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="ENTER YOUR EMAIL ADDRESS" class="newsletter-input" required aria-label="Email Input">
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elegant Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">ÉLAN<span>.</span></a>
+                    <p>Curated luxury fashion boutique celebrating traditional Indian handlooms and modern global silhouettes. Handcrafted elegance in every detail.</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://pinterest.com" target="_blank" class="social-icon" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                        <a href="https://whatsapp.com" target="_blank" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Collections</h4>
+                    <ul class="footer-links">
+                        <li><a href="collections.html?category=Sarees">Luxury Sarees</a></li>
+                        <li><a href="collections.html?category=Kurtis">Designer Kurtas</a></li>
+                        <li><a href="collections.html?category=Bridal">Bridal Couture</a></li>
+                        <li><a href="collections.html?category=Western%20Wear">Contemporary Wear</a></li>
+                        <li><a href="collections.html?category=Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Brand Story</a></li>
+                        <li><a href="gallery.html">Masonry Gallery</a></li>
+                        <li><a href="booking.html">Book styling session</a></li>
+                        <li><a href="contact.html">Store Location</a></li>
+                        <li><a href="pitch.html" style="color: var(--accent-gold); font-weight: 600;"><i class="fa-solid fa-chart-line" style="margin-right: 5px;"></i> Client Pitch Deck</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact-col">
+                    <h4 class="footer-heading">Atelier Store</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>102, Gold Crest Plaza, Jubilee Hills, Hyderabad - 500033</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 98765 43210 / 040-4567890</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>concierge@elanboutique.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Mon - Sat: 11:00 AM - 8:30 PM<br>Sunday: By Appointment Only</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ÉLAN Boutique. All Rights Reserved. Crafted for Portfolio Showcase.</p>
+                <p>Designed with <i class="fa-solid fa-heart" style="color: var(--accent-gold);"></i> for Modern Fashion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Actions (WhatsApp & Back To Top) -->
+    <div class="floating-actions">
+        <button class="btn-floating btn-whatsapp" id="whatsapp-btn" aria-label="Contact via WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </button>
+        <button class="btn-floating btn-back-to-top" id="back-to-top" aria-label="Back to Top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Common JS scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

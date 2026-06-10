@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ÉLAN Boutique - Curated luxury fashion for the modern woman. Ethnic Wear, Contemporary Designs, Bridal Couture, and accessories. Book your styling session.">
+    <title>ÉLAN Boutique | Luxury Fashion & Styling Atelier</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Animated Loading Screen -->
+    <div id="loader">
+        <div class="loader-logo">ÉLAN<span>.</span></div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="header-logo">ÉLAN<span>.</span></a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="booking.html" class="nav-link">Book Styling</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-icons">
+                <a href="collections.html?search=true" class="nav-icon" id="search-nav-trigger" aria-label="Search Collection">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="collections.html?wishlist=true" class="nav-icon" id="wishlist-nav-trigger" aria-label="View Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="wishlist-count">0</span>
+                </a>
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-regular fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="assets/images/hero_banner.png" alt="ÉLAN Boutique Hero Fashion Banner">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Haute Couture 2026</span>
+                <h1 class="hero-title">Curated Fashion for the <span>Modern Woman</span></h1>
+                <p class="hero-description">Discover a sophisticated fusion of traditional elegance and modern silhouettes, meticulously handcrafted for the discerning boutique client.</p>
+                <div class="hero-ctas">
+                    <a href="collections.html" class="btn btn-primary">Explore Collection</a>
+                    <a href="booking.html" class="btn btn-outline">Book Styling Session</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Collections Section -->
+    <section class="section collections-section">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Exquisite Curation</span>
+                <h2 class="section-title">Featured <span>Collections</span></h2>
+            </div>
+            
+            <div class="collections-grid reveal">
+                <!-- Ethnic Wear -->
+                <div class="collection-card large" onclick="location.href='collections.html?category=Sarees'">
+                    <div class="collection-img-wrapper">
+                        <img src="assets/images/ethnic_wear.png" alt="Luxury Ethnic Wear Saree Collection">
+                    </div>
+                    <div class="collection-overlay">
+                        <h3 class="collection-title">Ethnic <span>Wear</span></h3>
+                        <span class="collection-link">Discover Sarees & Lehengas <i class="fa-solid fa-arrow-right-long"></i></span>
+                    </div>
+                </div>
+                
+                <!-- Contemporary Wear -->
+                <div class="collection-card large" onclick="location.href='collections.html?category=Western%20Wear'">
+                    <div class="collection-img-wrapper">
+                        <img src="assets/images/contemporary_wear.png" alt="Contemporary Western Silhouette Collection">
+                    </div>
+                    <div class="collection-overlay">
+                        <h3 class="collection-title">Contemporary <span>Wear</span></h3>
+                        <span class="collection-link">View Modern Blazers & Dresses <i class="fa-solid fa-arrow-right-long"></i></span>
+                    </div>
+                </div>
+
+                <!-- Bridal Collection -->
+                <div class="collection-card" onclick="location.href='collections.html?category=Bridal'">
+                    <div class="collection-img-wrapper">
+                        <img src="assets/images/bridal_collection.png" alt="Premium Bridal Lehenga Couture">
+                    </div>
+                    <div class="collection-overlay">
+                        <h3 class="collection-title">Bridal <span>Couture</span></h3>
+                        <span class="collection-link">Explore Bridal <i class="fa-solid fa-arrow-right-long"></i></span>
+                    </div>
+                </div>
+
+                <!-- Party Wear -->
+                <div class="collection-card" onclick="location.href='collections.html?category=Party%20Wear'">
+                    <div class="collection-img-wrapper">
+                        <img src="assets/images/hero_banner.png" alt="Elegant Evening Party Wear Gown">
+                    </div>
+                    <div class="collection-overlay">
+                        <h3 class="collection-title">Party <span>Wear</span></h3>
+                        <span class="collection-link">View Gowns <i class="fa-solid fa-arrow-right-long"></i></span>
+                    </div>
+                </div>
+
+                <!-- Accessories -->
+                <div class="collection-card" onclick="location.href='collections.html?category=Accessories'">
+                    <div class="collection-img-wrapper">
+                        <img src="assets/images/accessories.png" alt="Luxury Jewelry and Leather Accessories">
+                    </div>
+                    <div class="collection-overlay">
+                        <h3 class="collection-title">Bespoke <span>Accessories</span></h3>
+                        <span class="collection-link">Shop Accents <i class="fa-solid fa-arrow-right-long"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Products Grid -->
+    <section class="section products-section">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Chic & In Demand</span>
+                <h2 class="section-title">Trending <span>Now</span></h2>
+            </div>
+            
+            <div class="product-grid reveal" id="trending-products-container">
+                <!-- Rendered dynamically by collections.js for coherence, with hardcoded fallback cards -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="assets/images/ethnic_wear.png" alt="Ivory Silk Saree">
+                        <span class="product-badge">Trending</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Sarees</span>
+                        <h3 class="product-name">Handwoven Ivory Organza Saree</h3>
+                        <span class="product-price">₹28,500</span>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="assets/images/contemporary_wear.png" alt="Cream Blazer Set">
+                        <span class="product-badge">New</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Western Wear</span>
+                        <h3 class="product-name">Tailored Ivory Double-Breasted Blazer</h3>
+                        <span class="product-price">₹14,200</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="assets/images/bridal_collection.png" alt="Bridal Lehenga">
+                        <span class="product-badge">Exclusive</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bridal</span>
+                        <h3 class="product-name">Champagne Gold Zardozi Lehenga</h3>
+                        <span class="product-price">₹1,85,000</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="assets/images/accessories.png" alt="Designer Clutch">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3 class="product-name">Bespoke Gilded Pearl Handbag</h3>
+                        <span class="product-price">₹9,800</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center reveal" style="margin-top: 5rem;">
+                <a href="collections.html" class="btn btn-outline">View Entire Boutique Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Carousel -->
+    <section class="section collections-section" style="border-top: 1px solid var(--border-light);">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Freshly Tailored</span>
+                <h2 class="section-title">New <span>Arrivals</span></h2>
+            </div>
+            
+            <div class="carousel-outer reveal">
+                <button class="carousel-btn prev" id="carousel-prev" aria-label="Previous Slide">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next" id="carousel-next" aria-label="Next Slide">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                
+                <div class="carousel-container" id="arrivals-carousel">
+                    <!-- Slides loaded dynamically/duplicated structure -->
+                    <div class="carousel-slide">
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="assets/images/ethnic_wear.png" alt="Pastel Mint Kurta">
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Kurtis</span>
+                                <h3 class="product-name">Pastel Mint Hand-Embroidered Kurta</h3>
+                                <span class="product-price">₹12,500</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="assets/images/contemporary_wear.png" alt="Satin Wrap Dress">
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Western Wear</span>
+                                <h3 class="product-name">Champagne Draped Satin Gown</h3>
+                                <span class="product-price">₹22,000</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="assets/images/accessories.png" alt="Choker set">
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h3 class="product-name">Handcrafted Antique Polki Choker</h3>
+                                <span class="product-price">₹35,000</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="assets/images/bridal_collection.png" alt="Bridal Veil Lehenga">
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Bridal</span>
+                                <h3 class="product-name">Crimson Silk Royal Heritage Lehenga</h3>
+                                <span class="product-price">₹2,45,000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Client Stories</span>
+                <h2 class="section-title">Patron <span>Testimonials</span></h2>
+            </div>
+            
+            <div class="testimonial-container reveal">
+                <div class="testimonial-wrapper">
+                    <div class="testimonial-slide">
+                        <p class="testimonial-quote">"ÉLAN Boutique has redefined my wardrobe. The custom stitching and styling session for my wedding was impeccable. Every detail of the handwoven bridal lehenga was a masterpiece."</p>
+                        <span class="testimonial-client">Aditi Sharma, Bridal Client</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <p class="testimonial-quote">"The level of service at ÉLAN is outstanding. The personal styling consultant understood my preferences immediately and curated a contemporary look that got compliments all night."</p>
+                        <span class="testimonial-client">Meera Sen, Styling Client</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <p class="testimonial-quote">"Their attention to fabric selection and handcraft is unrivaled in local boutique design. I appreciate their shift toward sustainable luxury and traditional looms."</p>
+                        <span class="testimonial-client">Rhea Kapoor, Contemporary Client</span>
+                    </div>
+                </div>
+                <div class="testimonial-dots">
+                    <!-- Loaded dynamically -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram-inspired Fashion Gallery -->
+    <section class="section instagram-section">
+        <div class="container text-center reveal">
+            <span class="section-subtitle">Digital Atelier</span>
+            <h2 class="section-title">On the <span>Gram</span></h2>
+            <p style="margin-top: -1rem; font-size: 1.5rem; color: var(--text-secondary);">Follow us <a href="https://instagram.com" target="_blank" style="color: var(--accent-gold); font-weight: 500;">@elan.boutique.atelier</a> for daily fashion inspiration</p>
+        </div>
+        
+        <div class="instagram-grid reveal" style="margin-top: 5rem;">
+            <div class="instagram-item">
+                <img src="assets/images/hero_banner.png" alt="Atelier Shoot 1">
+                <div class="instagram-overlay"><i class="fa-brands fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+                <img src="assets/images/ethnic_wear.png" alt="Atelier Shoot 2">
+                <div class="instagram-overlay"><i class="fa-brands fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+                <img src="assets/images/contemporary_wear.png" alt="Atelier Shoot 3">
+                <div class="instagram-overlay"><i class="fa-brands fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+                <img src="assets/images/bridal_collection.png" alt="Atelier Shoot 4">
+                <div class="instagram-overlay"><i class="fa-brands fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+                <img src="assets/images/accessories.png" alt="Atelier Shoot 5">
+                <div class="instagram-overlay"><i class="fa-brands fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+                <img src="assets/images/designer_spotlight.png" alt="Atelier Shoot 6">
+                <div class="instagram-overlay"><i class="fa-brands fa-instagram"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-box glass-card reveal">
+                <span class="section-subtitle">Élan Privé</span>
+                <h3 style="font-size: 3rem; margin-top: 1rem; font-weight: 300;">Subscribe to the <span>Atelier Letters</span></h3>
+                <p style="font-size: 1.5rem; color: var(--text-secondary); margin-top: 1.5rem;">Join our exclusive registry for seasonal lookbooks, private trunk show invitations, and boutique updates.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="ENTER YOUR EMAIL ADDRESS" class="newsletter-input" required aria-label="Email Input">
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elegant Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">ÉLAN<span>.</span></a>
+                    <p>Curated luxury fashion boutique celebrating traditional Indian handlooms and modern global silhouettes. Handcrafted elegance in every detail.</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://pinterest.com" target="_blank" class="social-icon" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                        <a href="https://whatsapp.com" target="_blank" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Collections</h4>
+                    <ul class="footer-links">
+                        <li><a href="collections.html?category=Sarees">Luxury Sarees</a></li>
+                        <li><a href="collections.html?category=Kurtis">Designer Kurtas</a></li>
+                        <li><a href="collections.html?category=Bridal">Bridal Couture</a></li>
+                        <li><a href="collections.html?category=Western%20Wear">Contemporary Wear</a></li>
+                        <li><a href="collections.html?category=Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Brand Story</a></li>
+                        <li><a href="gallery.html">Masonry Gallery</a></li>
+                        <li><a href="booking.html">Book styling session</a></li>
+                        <li><a href="contact.html">Store Location</a></li>
+                        <li><a href="pitch.html" style="color: var(--accent-gold); font-weight: 600;"><i class="fa-solid fa-chart-line" style="margin-right: 5px;"></i> Client Pitch Deck</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact-col">
+                    <h4 class="footer-heading">Atelier Store</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>102, Gold Crest Plaza, Jubilee Hills, Hyderabad - 500033</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 91234 56789/ 040-4567890</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>concierge@elanboutique.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Mon - Sat: 11:00 AM - 8:30 PM<br>Sunday: By Appointment Only</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ÉLAN Boutique. All Rights Reserved. Crafted for Portfolio Showcase.</p>
+                <p>Designed with <i class="fa-solid fa-heart" style="color: var(--accent-gold);"></i> for Modern Fashion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Actions (WhatsApp & Back To Top) -->
+    <div class="floating-actions">
+        <button class="btn-floating btn-whatsapp" id="whatsapp-btn" aria-label="Contact via WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </button>
+        <button class="btn-floating btn-back-to-top" id="back-to-top" aria-label="Back to Top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Dynamic Modal Overlay for quick view (Global hooks) -->
+    <div class="modal-overlay" id="global-product-modal">
+        <div class="modal-container glass-card" id="global-modal-content">
+            <!-- Rendered by JS -->
+        </div>
+    </div>
+
+    <!-- Common JS scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/collections.js"></script>
+    
+    <!-- Local script for Home Page Carousel -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const carouselContainer = document.getElementById('arrivals-carousel');
+            const prevBtn = document.getElementById('carousel-prev');
+            const nextBtn = document.getElementById('carousel-next');
+            
+            if (carouselContainer) {
+                let scrollAmount = 0;
+                const cardWidth = carouselContainer.querySelector('.carousel-slide').offsetWidth + 30; // Card width + gap
+                const maxScroll = carouselContainer.scrollWidth - carouselContainer.offsetWidth;
+
+                nextBtn.addEventListener('click', () => {
+                    scrollAmount = Math.min(scrollAmount + cardWidth, maxScroll);
+                    carouselContainer.style.transform = `translateX(-${scrollAmount}px)`;
+                });
+
+                prevBtn.addEventListener('click', () => {
+                    scrollAmount = Math.max(scrollAmount - cardWidth, 0);
+                    carouselContainer.style.transform = `translateX(-${scrollAmount}px)`;
+                });
+
+                // Update sizes on resize
+                window.addEventListener('resize', () => {
+                    scrollAmount = 0;
+                    carouselContainer.style.transform = `translateX(0px)`;
+                });
+            }
+        });
+    </script>
+</body>
+</html>

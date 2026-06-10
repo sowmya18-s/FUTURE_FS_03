@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit ÉLAN Boutique in Jubilee Hills, Hyderabad. Contact our atelier concierge, check opening hours, or send an inquiry for custom bespoke fashion designs.">
+    <title>Contact Us | ÉLAN Boutique Atelier Location & Hours</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Animated Loading Screen -->
+    <div id="loader">
+        <div class="loader-logo">ÉLAN<span>.</span></div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="header-logo">ÉLAN<span>.</span></a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="booking.html" class="nav-link">Book Styling</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            
+            <div class="nav-icons">
+                <a href="collections.html?search=true" class="nav-icon" id="search-nav-trigger" aria-label="Search Collection">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="collections.html?wishlist=true" class="nav-icon" id="wishlist-nav-trigger" aria-label="View Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="wishlist-count">0</span>
+                </a>
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-regular fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header (Editorial) -->
+    <section class="collections-header">
+        <div class="container">
+            <span class="section-subtitle">Reach Our Concierge</span>
+            <h1 class="section-title">Connect with the <span>Atelier</span></h1>
+            <p style="font-size: 1.6rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto;">Our dedicated client service team is here to assist with design inquiries, custom stitching queries, or order tracking.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content Section -->
+    <section class="section contact-section" style="background-color: var(--bg-secondary); padding-top: 5rem;">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Left Column (Contact details / Hours / Map) -->
+                <div class="contact-info-wrapper reveal">
+                    <h2 class="section-title" style="text-align: left; font-size:3.2rem; margin-bottom:4rem;">Atelier <span>Information</span></h2>
+                    
+                    <ul class="contact-info-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h3 class="contact-info-title">Atelier Address</h3>
+                                <p class="contact-info-desc">102, Gold Crest Plaza, Road No. 36, Jubilee Hills, Hyderabad - 500033</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h3 class="contact-info-title">Client Support</h3>
+                                <p class="contact-info-desc">+91 91234 56789 (Mobile) <br> 040-4567890 (Landline)</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h3 class="contact-info-title">Electronic Mail</h3>
+                                <p class="contact-info-desc">concierge@elanboutique.com</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <div>
+                                <h3 class="contact-info-title">Atelier Hours</h3>
+                                <p class="contact-info-desc">Monday - Saturday: 11:00 AM - 8:30 PM <br> Sunday: By Appointment Only</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <!-- Map Simulation -->
+                    <div class="map-container" style="margin-top: 4rem;">
+                        <div class="map-placeholder">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <h4>Interactive Studio Map</h4>
+                            <p style="font-size: 1.4rem; color: var(--text-secondary); max-width: 320px; margin-bottom: 2rem;">Click below to launch real-time directions on Google Maps to Jubilee Hills.</p>
+                            <a href="https://maps.google.com/?q=Jubilee+Hills,+Hyderabad" target="_blank" class="btn btn-outline" style="padding: 1rem 2.5rem; font-size:1.1rem;">Launch Navigation Map</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column (Inquiry Form) -->
+                <div class="contact-form-wrapper reveal">
+                    <form class="booking-form glass-card" id="elan-contact-form" style="padding: 5rem 4rem;" novalidate>
+                        <h3 style="font-family: var(--font-heading); font-size: 2.6rem; margin-bottom: 3rem; font-weight: 300;">Write a <span>Message</span></h3>
+                        
+                        <div class="form-group">
+                            <label for="contact-name" class="form-label">Full Name</label>
+                            <input type="text" id="contact-name" class="form-control" placeholder="YOUR FULL NAME" required aria-label="Full Name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email" class="form-label">Email Address</label>
+                            <input type="email" id="contact-email" class="form-control" placeholder="EMAIL ADDRESS" required aria-label="Email Address">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-subject" class="form-label">Inquiry Subject</label>
+                            <select id="contact-subject" class="form-control" required aria-label="Inquiry Subject">
+                                <option value="" disabled selected>CHOOSE INQUIRY SUBJECT</option>
+                                <option value="Design Customization">DESIGN CUSTOMIZATION</option>
+                                <option value="Order Tracking">ORDER STATUS & SHIPPING</option>
+                                <option value="Bespoke Stitching">BESPOKE STITCHING QUESTIONS</option>
+                                <option value="Other">OTHER GENERAL INQUIRY</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message" class="form-label">Message Details</label>
+                            <textarea id="contact-message" rows="5" class="form-control" placeholder="WRITE YOUR DETAILED MESSAGE HERE..." style="resize:none;" required aria-label="Message details"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1.8rem 0;">Send Atelier Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elegant Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">ÉLAN<span>.</span></a>
+                    <p>Curated luxury fashion boutique celebrating traditional Indian handlooms and modern global silhouettes. Handcrafted elegance in every detail.</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://pinterest.com" target="_blank" class="social-icon" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                        <a href="https://whatsapp.com" target="_blank" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Collections</h4>
+                    <ul class="footer-links">
+                        <li><a href="collections.html?category=Sarees">Luxury Sarees</a></li>
+                        <li><a href="collections.html?category=Kurtis">Designer Kurtas</a></li>
+                        <li><a href="collections.html?category=Bridal">Bridal Couture</a></li>
+                        <li><a href="collections.html?category=Western%20Wear">Contemporary Wear</a></li>
+                        <li><a href="collections.html?category=Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Brand Story</a></li>
+                        <li><a href="gallery.html">Masonry Gallery</a></li>
+                        <li><a href="booking.html">Book styling session</a></li>
+                        <li><a href="contact.html">Store Location</a></li>
+                        <li><a href="pitch.html" style="color: var(--accent-gold); font-weight: 600;"><i class="fa-solid fa-chart-line" style="margin-right: 5px;"></i> Client Pitch Deck</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact-col">
+                    <h4 class="footer-heading">Atelier Store</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>102, Gold Crest Plaza, Jubilee Hills, Hyderabad - 500033</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 91234 56789 / 040-4567890</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>concierge@elanboutique.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Mon - Sat: 11:00 AM - 8:30 PM<br>Sunday: By Appointment Only</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ÉLAN Boutique. All Rights Reserved. Crafted for Portfolio Showcase.</p>
+                <p>Designed with <i class="fa-solid fa-heart" style="color: var(--accent-gold);"></i> for Modern Fashion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Actions (WhatsApp & Back To Top) -->
+    <div class="floating-actions">
+        <button class="btn-floating btn-whatsapp" id="whatsapp-btn" aria-label="Contact via WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </button>
+        <button class="btn-floating btn-back-to-top" id="back-to-top" aria-label="Back to Top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Common JS scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const contactForm = document.getElementById('elan-contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    
+                    // Simple Validation
+                    const name = document.getElementById('contact-name').value.trim();
+                    const email = document.getElementById('contact-email').value.trim();
+                    const subject = document.getElementById('contact-subject').value;
+                    const message = document.getElementById('contact-message').value.trim();
+                    
+                    if (name.length < 3 || email.length < 5 || !subject || message.length < 10) {
+                        alert("Please fill in all form details with valid entries before sending.");
+                        return;
+                    }
+                    
+                    const submitBtn = contactForm.querySelector('button[type="submit"]');
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Submitting...';
+                    
+                    setTimeout(() => {
+                        alert(`Thank you ${name}. Your message regarding "${subject}" has been successfully delivered. Our desk will email you back within 24 hours.`);
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = 'Send Atelier Message';
+                        contactForm.reset();
+                    }, 1200);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
